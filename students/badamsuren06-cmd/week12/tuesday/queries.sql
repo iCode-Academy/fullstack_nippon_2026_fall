@@ -4,3 +4,8 @@
 Цагаан сар      1998
 Цагаан шувуу    2001
 Хөх морь        2005
+
+SELECT title, "year"
+FROM book
+WHERE "year" < 2010
+ORDER BY "year" ASC;
