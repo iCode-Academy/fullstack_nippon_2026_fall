@@ -7,6 +7,7 @@
 - [W12D03 · Лхагва — Гүйлгээ ба номын дэлгэрэнгүй хуудас](exercises/week12/wednesday/README.md)
 - [W12D04 · Пүрэв — Бүртгэлийн маягт ба номын хайлт](exercises/week12/thursday/README.md)
 - [W12D05 · Баасан — JOIN ба хувийн каталог](exercises/week12/friday/README.md)
+- [W12DVD · DVD Rental — заавал хийх таван түвшин](exercises/week12/dvdrental/README.md)
 
 ## 13-р долоо хоног · SQL ба CSS
 

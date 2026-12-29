@@ -19,6 +19,8 @@ def check():
     days = [(week, day) for week in ("week12", "week13")
             for day in ("monday", "tuesday", "wednesday", "thursday", "friday")
             if any(p.startswith(f"{prefix}{week}/{day}/".encode()) for p in changes)]
+    if any(p.startswith(f"{prefix}week12/dvdrental/".encode()) for p in changes):
+        days.append(("week12", "dvdrental"))
     if len(days) != 1:
         sys.exit(f"Submit exactly one week and day under {prefix}")
     week, day = days[0]
@@ -27,6 +29,8 @@ def check():
         FILES = week13.FILES[day]
         def validate(files):
             week13.validate(day, files, os.environ["AUTHOR"])
+    elif day == "dvdrental":
+        from dvdrental import FILES, validate
     elif day == "monday":
         from monday import FILES, validate
     elif day == "tuesday":
