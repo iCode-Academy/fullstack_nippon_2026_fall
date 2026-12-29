@@ -15,7 +15,7 @@ pg_restore --no-owner --no-acl --exit-on-error -d dvdrental dvdrental.tar
 
 ## Даваа · Түвшин 1 — Хүснэгтийн мөр унших
 
-`level-1.sql` — `film_id` нь 1, 2, 3 байх киноны `film_id`, `title` баганыг авч, ID-аар өсөх дарааллаар эрэмбэл.
+`level-1.sql` — `film` хүснэгтээс `film_id`, `title` гэсэн хоёр баганыг сонго. Эхний гурван мөрийг тогтмол дарааллаар авахын тулд асуулгын төгсгөлд `ORDER BY film_id LIMIT 3` гэж бич.
 
 ## Мягмар · Түвшин 2 — Шүүх ба эрэмбэлэх
 
